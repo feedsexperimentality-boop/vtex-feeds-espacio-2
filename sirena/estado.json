@@ -1,0 +1,92 @@
+{
+  "tienda": "sirena",
+  "actualizado": "2026-12-02T16:32:13.836Z",
+  "frecuencia_horas": 24,
+  "duracion_segundos": 101,
+  "productos_vtex": 19039,
+  "productos": 19035,
+  "grupos_de_precio": 36,
+  "skus_encontrados": 19093,
+  "skus": 13519,
+  "agotados": 5574,
+  "productos_sin_precio": 5563,
+  "lista_agotados": true,
+  "incompletos": 0,
+  "link_roto": 0,
+  "links_rotos": [],
+  "cambios": {
+    "nuevos": 164,
+    "modificados": 2268,
+    "eliminados": 139
+  },
+  "fuente_precio": {
+    "base": 13519
+  },
+  "feeds": [
+    "meta",
+    "google",
+    "tiktok",
+    "pinterest"
+  ],
+  "exclusiones": [],
+  "excluidos": {
+    "meta": 0,
+    "google": 0,
+    "tiktok": 0,
+    "pinterest": 0
+  },
+  "config": "pSuyce/gCbHr",
+  "historial": [
+    {
+      "fecha": "2026-12-02T16:32:13.836Z",
+      "skus": 13519,
+      "skus_encontrados": 19093,
+      "agotados": 5574,
+      "incompletos": 0,
+      "nuevos": 164,
+      "modificados": 2268,
+      "eliminados": 139
+    },
+    {
+      "fecha": "2026-12-01T03:47:49.797Z",
+      "skus": 13494,
+      "skus_encontrados": 19067,
+      "agotados": 5573,
+      "incompletos": 0,
+      "nuevos": 0,
+      "modificados": 0,
+      "eliminados": 1
+    },
+    {
+      "fecha": "2026-12-01T03:18:34.310Z",
+      "skus": 13495,
+      "skus_encontrados": 19069,
+      "agotados": 5574,
+      "incompletos": 0,
+      "nuevos": 0,
+      "modificados": 0,
+      "eliminados": 1
+    },
+    {
+      "fecha": "2026-12-01T03:13:38.987Z",
+      "skus": 13496,
+      "skus_encontrados": 19069,
+      "agotados": 5573,
+      "incompletos": 0,
+      "nuevos": 1,
+      "modificados": 0,
+      "eliminados": 0
+    },
+    {
+      "fecha": "2026-12-01T02:58:02.641Z",
+      "skus": 13495,
+      "skus_encontrados": 13511,
+      "agotados": 16,
+      "incompletos": 0,
+      "primera_vez": true,
+      "nuevos": 13495,
+      "modificados": 0,
+      "eliminados": 0
+    }
+  ]
+}
