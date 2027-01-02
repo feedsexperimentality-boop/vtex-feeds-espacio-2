@@ -1,0 +1,10 @@
+{
+  "espacio": 2,
+  "bytes": 39622700,
+  "limite": 1073741824,
+  "porcentaje": 3.7,
+  "archivo_mayor": "sirena/google.xml",
+  "archivo_mayor_bytes": 13886871,
+  "limite_archivo": 104857600,
+  "alerta": false
+}
